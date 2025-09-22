@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="normalize.css" />
+    <link
+      rel="stylesheet"
+      href="node_modules/modern-normalize/modern-normalize.css"
+    />
+  </head>
+  <body>
+    <aside>
+      <div class="logo">
+        <img src="assets/images/odin-lined-logo.png" alt="" />
+        <h1>ODIN</h1>
+      </div>
+    </aside>
+    <main>
+      <section class="top">
+        <p>
+          This is not a real online service! You know you need something like
+          this in your life to help you realized your deepest dreams. Sign up
+          <em>now</em> to get started.<br /><br />You <em>know</em> you want
+          to.<br /><br />
+        </p>
+      </section>
+      <form action="">
+        <h2>Let's do this!</h2>
+        <section id="form">
+          <div class="left">
+            <label for="first-name">First Name: </label>
+            <input type="text" id="first-name" name="first-name" value="Thor" />
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" />
+            <label for="pwd">Password</label>
+            <input type="password" id="pwd" name="pwd" required />
+          </div>
+          <div class="right">
+            <label for="last-name">Last Name:</label>
+            <input
+              type="text"
+              id="last-name"
+              name="last-name"
+              value="Odinson"
+            />
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" />
+
+            <label for="pwd-confirm">Confirm Password</label>
+            <input
+              type="password"
+              id="pwd-confirm"
+              name="pwd-confirm"
+              required
+            />
+          </div>
+        </section>
+      </form>
+      <section class="footer">
+        <button type="submit">Create Account</button>
+        <p>Already have an account? <a href="#">Log In</a></p>
+      </section>
+    </main>
+  </body>
+</html>

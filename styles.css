@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  height: 140vh;
+  background-color: #f9fafb;
+  font-family: 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif;
+}
+
+aside {
+  color: #fff;
+  width: 70%;
+  height: 140vh;
+  background-image: url(assets/images/sign-up-bg.jpg);
+  background-size: cover;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Norse', 'Inter', Arial, Helvetica, sans-serif;
+  font-size: 80px;
+  width: 100%;
+  background-color: rgba(0,0,0,0.5);
+  padding: 20px 0;
+  margin-top: 210px;
+}
+
+.logo > img {
+  width: 15%;
+}
+
+section {
+  height: 30vh;
+  padding-left: 50px;
+}
+
+label {
+  display: block;
+}
+
+form {
+  background-color: #fff;
+  display: block;
+  padding: 25px 0 40px 0;
+  box-shadow: 0px 5px 10px rgb(0,0,0,0.15);
+}
+
+form > h2,
+section.top {
+  color: #000;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.25;
+
+}
+
+section.top {
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding-top: 70px;
+
+}
+
+section.top > p {
+  width: 80%;
+  padding: 0 0 20px 0;
+}
+
+section#form {
+  display: flex;
+  gap: 70px;
+}
+
+form > h2 {
+  padding-left: 50px;
+}
+
+input {
+  width: 250px;
+  padding: 10px;
+  border: 1px solid #E5E7EB ;
+  border-radius: 5px;
+  outline: none;
+}
+
+input:focus {
+  border: 1px solid blue;
+  box-shadow: 0px 2px 5px rgb(0,0,0,0.25);
+}
+
+input[type=password]:invalid {
+  border: 1px solid red;
+}
+
+label {
+  color: #343D49;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  margin-top: 20px;
+}
+
+section.footer {
+  height: 30vh;
+}
+
+section.footer > p {
+  font-weight: 500;
+}
+
+button {
+  font-size: 15px;
+  color: #fff;
+  font-weight: 500;
+  background-color: #596D48;
+  border: none;
+  border-radius: 5px;
+  padding: 15px 50px;
+  margin: 30px 0;
+}
+
+a {
+  color: #596D48;
+  text-decoration: none;
+}
